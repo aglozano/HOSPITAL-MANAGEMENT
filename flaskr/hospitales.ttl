@@ -1,0 +1,305 @@
+@prefix rdf:	<http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix dbo:	<http://dbpedia.org/ontology/> .
+<http://es.dbpedia.org/resource/Hospital_General_Universitario_Gregorio_Mara\u00F1\u00F3n>	rdf:type	dbo:Building .
+@prefix wikidata:	<http://www.wikidata.org/entity/> .
+<http://es.dbpedia.org/resource/Hospital_General_Universitario_Gregorio_Mara\u00F1\u00F3n>	rdf:type	wikidata:Q16917 .
+@prefix schema:	<http://schema.org/> .
+<http://es.dbpedia.org/resource/Hospital_General_Universitario_Gregorio_Mara\u00F1\u00F3n>	rdf:type	schema:Hospital ,
+		schema:Place ,
+		dbo:Hospital ,
+		dbo:Place ,
+		dbo:Location ,
+		wikidata:Q41176 .
+@prefix owl:	<http://www.w3.org/2002/07/owl#> .
+<http://es.dbpedia.org/resource/Hospital_General_Universitario_Gregorio_Mara\u00F1\u00F3n>	rdf:type	owl:Thing ,
+		dbo:ArchitecturalStructure .
+@prefix rdfs:	<http://www.w3.org/2000/01/rdf-schema#> .
+<http://es.dbpedia.org/resource/Hospital_General_Universitario_Gregorio_Mara\u00F1\u00F3n>	rdfs:label	"Hospital General Universitario Gregorio Mara\u00F1\u00F3n"@es ;
+	rdfs:comment	"El Hospital General Universitario Gregorio Mara\u00F1\u00F3n es un centro hospitalario de titularidad p\u00FAblica, situado en el distrito de Retiro de la ciudad de Madrid, Espa\u00F1a. Est\u00E1 administrado por el Servicio Madrile\u00F1o de Salud, dependiente de la Consejer\u00EDa de Sanidad y es uno de los principales hospitales de la capital."@es ;
+	owl:sameAs	<http://es.dbpedia.org/resource/Hospital_General_Universitario_Gregorio_Mara\u00F1\u00F3n> .
+@prefix foaf:	<http://xmlns.com/foaf/0.1/> .
+<http://es.dbpedia.org/resource/Hospital_General_Universitario_Gregorio_Mara\u00F1\u00F3n>	foaf:name	"Hospital General Universitario Gregorio Mara\u00F1\u00F3n"@es .
+@prefix ns7:	<http://www.madrid.org/cs/Satellite%3Fpagename=HospitalGregorioMaranon/Page/> .
+<http://es.dbpedia.org/resource/Hospital_General_Universitario_Gregorio_Mara\u00F1\u00F3n>	foaf:homepage	ns7:HGMA_home .
+@prefix dct:	<http://purl.org/dc/terms/> .
+@prefix category-es:	<http://es.dbpedia.org/resource/Categor\u00EDa:> .
+<http://es.dbpedia.org/resource/Hospital_General_Universitario_Gregorio_Mara\u00F1\u00F3n>	dct:subject	category-es:Hospitales_de_Madrid ,
+		category-es:Edificios_y_estructuras_del_barrio_de_Ibiza ;
+	foaf:isPrimaryTopicOf	<http://es.wikipedia.org/wiki/Hospital_General_Universitario_Gregorio_Mara\u00F1\u00F3n> ;
+	dbo:wikiPageID	8963590 ;
+	dbo:wikiPageRevisionID	129651192 ;
+	dbo:wikiPageExternalLink	ns7:HGMA_home ,
+		<https://www.acreditacionqh.com/> .
+@prefix ns10:	<https://www.aenor.com/certificacion/calidad/> .
+<http://es.dbpedia.org/resource/Hospital_General_Universitario_Gregorio_Mara\u00F1\u00F3n>	dbo:wikiPageExternalLink	ns10:efqm ,
+		ns10:iso-9001 .
+@prefix ns11:	<https://www.aenor.com/certificacion/medio-ambiente/> .
+<http://es.dbpedia.org/resource/Hospital_General_Universitario_Gregorio_Mara\u00F1\u00F3n>	dbo:wikiPageExternalLink	ns11:gestion-ambiental ,
+		<https://www.iisgm.com/> .
+@prefix ns12:	<https://www.merco.info/es/> .
+<http://es.dbpedia.org/resource/Hospital_General_Universitario_Gregorio_Mara\u00F1\u00F3n>	dbo:wikiPageExternalLink	ns12:monitor-reputacion-sanitaria-hospitales .
+@prefix xsd:	<http://www.w3.org/2001/XMLSchema#> .
+<http://es.dbpedia.org/resource/Hospital_General_Universitario_Gregorio_Mara\u00F1\u00F3n>	dbo:wikiPageLength	"14956"^^xsd:nonNegativeInteger .
+@prefix prop-es:	<http://es.dbpedia.org/property/> .
+<http://es.dbpedia.org/resource/Hospital_General_Universitario_Gregorio_Mara\u00F1\u00F3n>	prop-es:especialidad	"M\u00FAltiples"@es ;
+	prop-es:sitioWeb	ns7:HGMA_home ;
+	<http://es.dbpedia.org/property/organizaci\u00F3n>	<http://es.dbpedia.org/resource/Servicio_Madrile\u00F1o_de_Salud> .
+@prefix dbpedia-es:	<http://es.dbpedia.org/resource/> .
+<http://es.dbpedia.org/resource/Hospital_General_Universitario_Gregorio_Mara\u00F1\u00F3n>	dbo:location	dbpedia-es:Madrid ,
+		<http://es.dbpedia.org/resource/Espa\u00F1a> .
+@prefix prov:	<http://www.w3.org/ns/prov#> .
+<http://es.dbpedia.org/resource/Hospital_General_Universitario_Gregorio_Mara\u00F1\u00F3n>	prov:wasDerivedFrom	<http://es.wikipedia.org/wiki/Hospital_General_Universitario_Gregorio_Mara\u00F1\u00F3n?oldid=129651192&ns=0> ;
+	dbo:abstract	"El Hospital General Universitario Gregorio Mara\u00F1\u00F3n es un centro hospitalario de titularidad p\u00FAblica, situado en el distrito de Retiro de la ciudad de Madrid, Espa\u00F1a. Est\u00E1 administrado por el Servicio Madrile\u00F1o de Salud, dependiente de la Consejer\u00EDa de Sanidad y es uno de los principales hospitales de la capital."@es ;
+	prop-es:nombre	"Hospital General Universitario Gregorio Mara\u00F1\u00F3n"@es ;
+	<http://es.dbpedia.org/property/fundaci\u00F3n>	"Julio de 1968"@es ;
+	prop-es:tipo	"P\u00FAblica"@es ;
+	prop-es:imagen	"Maternidad de O'Donnell  07.jpg"@es ;
+	<http://es.dbpedia.org/property/localizaci\u00F3n>	"C/Doctor Esquerdo, 46. 28007 Madrid, Espa\u00F1a."@es ;
+	prop-es:pie	"Hospital Gregorio Mara\u00F1\u00F3n"@es .
+<http://es.wikipedia.org/wiki/Hospital_General_Universitario_Gregorio_Mara\u00F1\u00F3n>	foaf:primaryTopic	<http://es.dbpedia.org/resource/Hospital_General_Universitario_Gregorio_Mara\u00F1\u00F3n> .
+<http://es.dbpedia.org/resource/Hospital_Universitario_Gregorio_Mara\u00F1\u00F3n>	dbo:wikiPageRedirects	<http://es.dbpedia.org/resource/Hospital_General_Universitario_Gregorio_Mara\u00F1\u00F3n> .
+dbpedia-es:Ciudad_Sanitaria_Francisco_Franco	dbo:wikiPageRedirects	<http://es.dbpedia.org/resource/Hospital_General_Universitario_Gregorio_Mara\u00F1\u00F3n> .
+<http://es.dbpedia.org/resource/Hospital_Gregorio_Mara\u00F1\u00F3n>	dbo:wikiPageRedirects	<http://es.dbpedia.org/resource/Hospital_General_Universitario_Gregorio_Mara\u00F1\u00F3n> .
+
+
+@prefix foaf:	<http://xmlns.com/foaf/0.1/> .
+@prefix wikipedia-es:	<http://es.wikipedia.org/wiki/> .
+@prefix dbpedia-es:	<http://es.dbpedia.org/resource/> .
+wikipedia-es:Hospital_Universitario_La_Paz	foaf:primaryTopic	dbpedia-es:Hospital_Universitario_La_Paz .
+@prefix owl:	<http://www.w3.org/2002/07/owl#> .
+@prefix dbr:	<http://dbpedia.org/resource/> .
+dbr:Hospital_Universitario_La_Paz	owl:sameAs	dbpedia-es:Hospital_Universitario_La_Paz .
+@prefix rdf:	<http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix dbo:	<http://dbpedia.org/ontology/> .
+dbpedia-es:Hospital_Universitario_La_Paz	rdf:type	dbo:Building ,
+		dbo:Location ,
+		dbo:Place .
+@prefix wikidata:	<http://www.wikidata.org/entity/> .
+dbpedia-es:Hospital_Universitario_La_Paz	rdf:type	wikidata:Q16917 .
+@prefix schema:	<http://schema.org/> .
+dbpedia-es:Hospital_Universitario_La_Paz	rdf:type	schema:Hospital ,
+		schema:Place ,
+		dbo:ArchitecturalStructure ,
+		dbo:Hospital ,
+		owl:Thing ,
+		wikidata:Q41176 .
+@prefix rdfs:	<http://www.w3.org/2000/01/rdf-schema#> .
+dbpedia-es:Hospital_Universitario_La_Paz	rdfs:label	"Hospital Universitario La Paz"@es ;
+	rdfs:comment	"El Hospital Universitario La Paz es un centro hospitalario de titularidad p\u00FAblica, situado en el distrito de Fuencarral-El Pardo de la ciudad de Madrid. Est\u00E1 administrado por el Servicio Madrile\u00F1o de Salud, dependiente de la Consejer\u00EDa de Sanidad y es uno de los principales hospitales de referencia de Espa\u00F1a. Tambi\u00E9n es centro de referencia nacional e internacional en varias \u00E1reas espec\u00EDficas de elevado nivel de desarrollo cient\u00EDfico y tecnol\u00F3gico. Ser\u00E1 remodelado en 2019, cuando se inicien las obras de demolici\u00F3n para construir, en 3 fases, un nuevo complejo hospitalario. Las obras durar\u00E1n aproximadamente 10 a\u00F1os."@es ;
+	owl:sameAs	<http://rdf.freebase.com/ns/m.0123hj_k> ,
+		dbpedia-es:Hospital_Universitario_La_Paz ;
+	foaf:name	"Hospital Universitario La Paz"@es ;
+	foaf:homepage	<http://www.hulp.es/> ,
+		<http://www.hulp.es> .
+@prefix dct:	<http://purl.org/dc/terms/> .
+dbpedia-es:Hospital_Universitario_La_Paz	dct:subject	<http://es.dbpedia.org/resource/Categor\u00EDa:Entidades_vinculadas_a_la_Universidad_Aut\u00F3noma_de_Madrid> .
+@prefix category-es:	<http://es.dbpedia.org/resource/Categor\u00EDa:> .
+dbpedia-es:Hospital_Universitario_La_Paz	dct:subject	category-es:Entidades_condecoradas_con_la_gran_cruz_de_la_Orden_del_Dos_de_Mayo ,
+		category-es:Fuencarral-El_Pardo ,
+		category-es:Hospitales_de_Madrid ,
+		<http://es.dbpedia.org/resource/Categor\u00EDa:Hospitales_universitarios_de_Espa\u00F1a> ;
+	foaf:isPrimaryTopicOf	wikipedia-es:Hospital_Universitario_La_Paz ;
+	dbo:wikiPageID	1120865 ;
+	dbo:wikiPageRevisionID	129251394 ;
+	dbo:wikiPageExternalLink	<http://www.hulp.es> ,
+		<http://www.hulp.es/> .
+@prefix xsd:	<http://www.w3.org/2001/XMLSchema#> .
+dbpedia-es:Hospital_Universitario_La_Paz	dbo:bedCount	"1268"^^xsd:nonNegativeInteger ;
+	dbo:wikiPageLength	"9635"^^xsd:nonNegativeInteger .
+@prefix prop-es:	<http://es.dbpedia.org/property/> .
+dbpedia-es:Hospital_Universitario_La_Paz	prop-es:especialidad	"M\u00FAltiples"@es ;
+	prop-es:sitioWeb	<http://www.hulp.es/> ;
+	<http://es.dbpedia.org/property/afiliaci\u00F3n>	<http://es.dbpedia.org/resource/Universidad_Aut\u00F3noma_de_Madrid> ;
+	<http://es.dbpedia.org/property/organizaci\u00F3n>	<http://es.dbpedia.org/resource/Servicio_Madrile\u00F1o_de_Salud> ;
+	dbo:location	dbpedia-es:Paseo_de_la_Castellana ,
+		<http://es.dbpedia.org/resource/Espa\u00F1a> ,
+		dbpedia-es:Madrid .
+@prefix prov:	<http://www.w3.org/ns/prov#> .
+dbpedia-es:Hospital_Universitario_La_Paz	prov:wasDerivedFrom	<http://es.wikipedia.org/wiki/Hospital_Universitario_La_Paz?oldid=129251394&ns=0> ;
+	dbo:abstract	"El Hospital Universitario La Paz es un centro hospitalario de titularidad p\u00FAblica, situado en el distrito de Fuencarral-El Pardo de la ciudad de Madrid. Est\u00E1 administrado por el Servicio Madrile\u00F1o de Salud, dependiente de la Consejer\u00EDa de Sanidad y es uno de los principales hospitales de referencia de Espa\u00F1a. Tambi\u00E9n es centro de referencia nacional e internacional en varias \u00E1reas espec\u00EDficas de elevado nivel de desarrollo cient\u00EDfico y tecnol\u00F3gico. Ser\u00E1 remodelado en 2019, cuando se inicien las obras de demolici\u00F3n para construir, en 3 fases, un nuevo complejo hospitalario. Las obras durar\u00E1n aproximadamente 10 a\u00F1os."@es ;
+	prop-es:nombre	"Hospital Universitario La Paz"@es ;
+	<http://es.dbpedia.org/property/fundaci\u00F3n>	18 ;
+	prop-es:tipo	"P\u00FAblica"@es ;
+	prop-es:imagen	"Hospital Universitario La Paz  01.jpg"@es ;
+	<http://es.dbpedia.org/property/localizaci\u00F3n>	"P\u00BA de la Castellana, 261. 28046. Madrid, Espa\u00F1a."@es ;
+	prop-es:pie	"Hospital Universitario La Paz."@es ;
+	prop-es:camas	1268 .
+dbpedia-es:Hospital_Carlos_III	<http://es.dbpedia.org/property/afiliaci\u00F3n>	dbpedia-es:Hospital_Universitario_La_Paz .
+<http://es.dbpedia.org/resource/L\u00EDnea_132_(EMT_Madrid)>	prop-es:fin	dbpedia-es:Hospital_Universitario_La_Paz .
+<http://es.dbpedia.org/resource/L\u00EDnea_SE710_(EMT_Madrid)>	prop-es:fin	dbpedia-es:Hospital_Universitario_La_Paz .
+dbpedia-es:Ciudad_Sanitaria_de_la_Paz	dbo:wikiPageRedirects	dbpedia-es:Hospital_Universitario_La_Paz .
+dbpedia-es:Hospital_La_Paz	dbo:wikiPageRedirects	dbpedia-es:Hospital_Universitario_La_Paz .
+
+
+@prefix dbo:	<http://dbpedia.org/ontology/> .
+@prefix dbr:	<http://dbpedia.org/resource/> .
+dbr:Las_Palmas	dbo:wikiPageWikiLink	dbr:Hospital_Universitario_Insular_de_Gran_Canaria .
+@prefix foaf:	<http://xmlns.com/foaf/0.1/> .
+@prefix wikipedia-en:	<http://en.wikipedia.org/wiki/> .
+wikipedia-en:Hospital_Universitario_Insular_de_Gran_Canaria	foaf:primaryTopic	dbr:Hospital_Universitario_Insular_de_Gran_Canaria .
+dbr:Canary_Islands	dbo:wikiPageWikiLink	dbr:Hospital_Universitario_Insular_de_Gran_Canaria .
+dbr:List_of_university_hospitals	dbo:wikiPageWikiLink	dbr:Hospital_Universitario_Insular_de_Gran_Canaria .
+dbr:Tren_de_Gran_Canaria	dbo:wikiPageWikiLink	dbr:Hospital_Universitario_Insular_de_Gran_Canaria .
+dbr:List_of_hospitals_in_Spain	dbo:wikiPageWikiLink	dbr:Hospital_Universitario_Insular_de_Gran_Canaria .
+@prefix rdf:	<http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix owl:	<http://www.w3.org/2002/07/owl#> .
+dbr:Hospital_Universitario_Insular_de_Gran_Canaria	rdf:type	owl:Thing ,
+		dbo:Hospital .
+@prefix geo:	<http://www.w3.org/2003/01/geo/wgs84_pos#> .
+dbr:Hospital_Universitario_Insular_de_Gran_Canaria	rdf:type	geo:SpatialThing ,
+		dbo:building .
+@prefix rdfs:	<http://www.w3.org/2000/01/rdf-schema#> .
+dbr:Hospital_Universitario_Insular_de_Gran_Canaria	rdfs:label	"Hospital Universitario Insular de Gran Canaria"@en ,
+		"Hospital Universitario Insular de Gran Canaria"@sv ,
+		"Hospital Universitario Insular de Gran Canaria"@es ;
+	rdfs:comment	"El 'Hospital Universitario Insular de Gran Canaria es un centro hospitalario de alcance general. El Complejo Hospitalario Materno-Insular de Gran Canaria est\u00E1 conformado por el Hospital Universitario Insular de Gran Canaria y el Hospital Universitario Materno Infantil de Canarias.\u200B El complejo es, junto con el Hospital Universitario de Gran Canaria Doctor Negr\u00EDn, uno de los dos hospitales generales de la isla de Gran Canaria (Canarias, Espa\u00F1a). Se encuentra ubicado en la ciudad de Las Palmas de Gran Canaria, capital de la isla de Gran Canaria (Islas Canarias, Espa\u00F1a). Atiende a la poblaci\u00F3n del \u00E1rea sur y este de Gran Canaria y es hospital de referencia para la isla de Fuerteventura. El complejo se levanta en una parcela cercana a la entrada sur de la ciudad, en el margen de la Avenida Mar"@es ,
+		"The Hospital Universitario Insular de Gran Canaria (Insular University Hospital of Gran Canaria) is a teaching hospital of general scope in Gran Canaria (Canary Islands, Spain). Located in the city of Las Palmas de Gran Canaria, it was founded 13 February 1971 and consists in Februar 2021 of 503 beds. The first patient was hospitalized 20 September 1971."@en ,
+		"Hospital Universitario Insular de Gran Canaria \u00E4r ett universitetssjukhus som ligger i Gran Canaria (Kanarie\u00F6arna, Spanien). Det invigdes 1971 och ligger i s\u00F6dra delen av Las Palmas de Gran Canaria med utsikt \u00F6ver havet. Sjukhuset betj\u00E4nar inv\u00E5narna i \u00F6stra och s\u00F6dra kommunerna p\u00E5 Gran Canaria (Telde, Valsequillo, Ingenio, Ag\u00FCimes, Santa Luc\u00EDa de Tirajana, San Bartolom\u00E9 de Tirajana och Mog\u00E1n) och s\u00F6dra delen av Las Palmas de Gran Canaria, det \u00E4r \u00E4ven referenssjukhus till Fuerteventura och anses vara remisssjukhus f\u00F6r Kanarie\u00F6arna inom vissa specialiteter."@sv .
+@prefix xsd:	<http://www.w3.org/2001/XMLSchema#> .
+dbr:Hospital_Universitario_Insular_de_Gran_Canaria	geo:lat	"28.0811"^^xsd:float ;
+	geo:long	"-15.4173"^^xsd:float ;
+	foaf:depiction	<http://commons.wikimedia.org/wiki/Special:FilePath/Hospital_Universitario_Insular_de_Gran_Canaria.jpg> .
+@prefix dcterms:	<http://purl.org/dc/terms/> .
+@prefix dbc:	<http://dbpedia.org/resource/Category:> .
+dbr:Hospital_Universitario_Insular_de_Gran_Canaria	dcterms:subject	dbc:Teaching_hospitals_in_Spain ,
+		dbc:Hospitals_established_in_1971 ,
+		dbc:Hospitals_in_the_Canary_Islands ,
+		<http://dbpedia.org/resource/Category:1971_establishments_in_Spain> ,
+		dbc:Hospitals_in_Gran_Canaria ;
+	dbo:abstract	"Hospital Universitario Insular de Gran Canaria \u00E4r ett universitetssjukhus som ligger i Gran Canaria (Kanarie\u00F6arna, Spanien). Det invigdes 1971 och ligger i s\u00F6dra delen av Las Palmas de Gran Canaria med utsikt \u00F6ver havet. Sjukhuset betj\u00E4nar inv\u00E5narna i \u00F6stra och s\u00F6dra kommunerna p\u00E5 Gran Canaria (Telde, Valsequillo, Ingenio, Ag\u00FCimes, Santa Luc\u00EDa de Tirajana, San Bartolom\u00E9 de Tirajana och Mog\u00E1n) och s\u00F6dra delen av Las Palmas de Gran Canaria, det \u00E4r \u00E4ven referenssjukhus till Fuerteventura och anses vara remisssjukhus f\u00F6r Kanarie\u00F6arna inom vissa specialiteter."@sv ,
+		"El 'Hospital Universitario Insular de Gran Canaria es un centro hospitalario de alcance general. El Complejo Hospitalario Materno-Insular de Gran Canaria est\u00E1 conformado por el Hospital Universitario Insular de Gran Canaria y el Hospital Universitario Materno Infantil de Canarias.\u200B El complejo es, junto con el Hospital Universitario de Gran Canaria Doctor Negr\u00EDn, uno de los dos hospitales generales de la isla de Gran Canaria (Canarias, Espa\u00F1a). Se encuentra ubicado en la ciudad de Las Palmas de Gran Canaria, capital de la isla de Gran Canaria (Islas Canarias, Espa\u00F1a). Atiende a la poblaci\u00F3n del \u00E1rea sur y este de Gran Canaria y es hospital de referencia para la isla de Fuerteventura. El complejo se levanta en una parcela cercana a la entrada sur de la ciudad, en el margen de la Avenida Mar\u00EDtima y con vistas al mar, lo cual facilita un acceso r\u00E1pido desde la red principal de circulaci\u00F3n de la urbe y permite conseguir las condiciones de tranquilidad necesarias para la asistencia m\u00E9dica. El hospital cuenta con 718 camas y una superficie construida de 89.162 m\u00B2, y est\u00E1 gestionado por el Gobierno de Canarias a trav\u00E9s del Servicio Canario de Salud. Es el hospital de referencia para toda la provincia de Las Palmas en la especialidad de Trasplante Renal y tambi\u00E9n es el hospital de referencia para toda Canarias en la especialidad de lesiones medulares o trasplante coclear, entre otras especialidades.\u200B"@es ,
+		"The Hospital Universitario Insular de Gran Canaria (Insular University Hospital of Gran Canaria) is a teaching hospital of general scope in Gran Canaria (Canary Islands, Spain). Located in the city of Las Palmas de Gran Canaria, it was founded 13 February 1971 and consists in Februar 2021 of 503 beds. The first patient was hospitalized 20 September 1971. The hospital is managed by the Canarian Government via the Servicio Canario de Salud (Canary Health Service) and is geared to health care in the south and east of Gran Canaria (Telde, Valsequillo, Ingenio, Ag\u00FCimes, Santa Luc\u00EDa de Tirajana, San Bartolom\u00E9 de Tirajana, Mog\u00E1n and the south of Las Palmas de Gran Canaria). It is also the referral hospital of Fuerteventura and a referral hospital in some specialities of the Canary Islands."@en ;
+	dbo:wikiPageWikiLink	dbr:Canary_Islands ,
+		dbr:Gran_Canaria ,
+		dbr:Telde ,
+		<http://dbpedia.org/resource/Puerto_de_Mog\u00E1n> ,
+		<http://dbpedia.org/resource/Category:1971_establishments_in_Spain> ,
+		dbr:List_of_hospitals_in_Spain ,
+		<http://dbpedia.org/resource/Ag\u00FCimes> ,
+		<http://dbpedia.org/resource/San_Bartolom\u00E9_de_Tirajana> ,
+		dbr:University_of_Las_Palmas_de_Gran_Canaria ,
+		dbc:Hospitals_in_the_Canary_Islands ,
+		dbr:Spain ,
+		dbr:Valsequillo_de_Gran_Canaria ,
+		<http://dbpedia.org/resource/Ingenio,_Las_Palmas> ,
+		dbc:Hospitals_in_Gran_Canaria ,
+		<http://dbpedia.org/resource/Santa_Luc\u00EDa_de_Tirajana> ,
+		dbc:Hospitals_established_in_1971 ,
+		dbr:Las_Palmas_de_Gran_Canaria ,
+		dbr:Fuerteventura ,
+		dbc:Teaching_hospitals_in_Spain .
+@prefix dbp:	<http://dbpedia.org/property/> .
+@prefix dbt:	<http://dbpedia.org/resource/Template:> .
+dbr:Hospital_Universitario_Insular_de_Gran_Canaria	dbp:wikiPageUsesTemplate	dbt:Infobox_hospital ,
+		dbt:Europe-hospital-stub ,
+		dbt:Coord ,
+		dbt:Authority_control ,
+		dbt:In_lang ,
+		dbt:Spain-struct-stub ,
+		dbt:Gran_Canaria ;
+	dbp:location	dbr:Las_Palmas_de_Gran_Canaria ;
+	dbo:thumbnail	<http://commons.wikimedia.org/wiki/Special:FilePath/Hospital_Universitario_Insular_de_Gran_Canaria.jpg?width=300> ;
+	dbo:wikiPageRevisionID	1023655785 ;
+	dbo:wikiPageExternalLink	<https://web.archive.org/web/20110725165330/http:/chuimi.org/> ;
+	dbo:wikiPageLength	"4205"^^xsd:nonNegativeInteger ;
+	dbo:wikiPageID	49416487 ;
+	dbp:name	"Hospital Universitario Insular de Gran Canaria'''"@en ;
+	dbp:caption	"Main building"@en .
+@prefix yago-res:	<http://yago-knowledge.org/resource/> .
+dbr:Hospital_Universitario_Insular_de_Gran_Canaria	owl:sameAs	yago-res:Hospital_Universitario_Insular_de_Gran_Canaria ,
+		<http://viaf.org/viaf/127017278> ,
+		<http://arz.dbpedia.org/resource/\u0645\u0633\u062A\u0634\u0641\u0649_\u062C\u0627\u0645\u0639\u0629_\u062C\u0632\u064A\u0631\u0647_\u062C\u0631\u0627\u0646_\u0643\u0646\u0627\u0631\u064A\u0627> ,
+		dbr:Hospital_Universitario_Insular_de_Gran_Canaria .
+@prefix dbpedia-es:	<http://es.dbpedia.org/resource/> .
+dbr:Hospital_Universitario_Insular_de_Gran_Canaria	owl:sameAs	dbpedia-es:Hospital_Universitario_Insular_de_Gran_Canaria ,
+		<https://global.dbpedia.org/id/4myed> .
+@prefix wikidata:	<http://www.wikidata.org/entity/> .
+dbr:Hospital_Universitario_Insular_de_Gran_Canaria	owl:sameAs	wikidata:Q5902948 .
+@prefix dbpedia-sv:	<http://sv.dbpedia.org/resource/> .
+dbr:Hospital_Universitario_Insular_de_Gran_Canaria	owl:sameAs	dbpedia-sv:Hospital_Universitario_Insular_de_Gran_Canaria .
+@prefix georss:	<http://www.georss.org/georss/> .
+dbr:Hospital_Universitario_Insular_de_Gran_Canaria	georss:point	"28.0811 -15.4173" .
+@prefix gold:	<http://purl.org/linguistics/gold/> .
+dbr:Hospital_Universitario_Insular_de_Gran_Canaria	gold:hypernym	dbr:Hospital .
+@prefix schema:	<http://schema.org/> .
+dbr:Hospital_Universitario_Insular_de_Gran_Canaria	schema:sameAs	<http://viaf.org/viaf/127017278> .
+@prefix skos:	<http://www.w3.org/2004/02/skos/core#> .
+dbr:Hospital_Universitario_Insular_de_Gran_Canaria	skos:closeMatch	<http://www.grid.ac/institutes/grid.411322.7> .
+@prefix prov:	<http://www.w3.org/ns/prov#> .
+dbr:Hospital_Universitario_Insular_de_Gran_Canaria	prov:wasDerivedFrom	<http://en.wikipedia.org/wiki/Hospital_Universitario_Insular_de_Gran_Canaria?oldid=1023655785&ns=0> ;
+	foaf:isPrimaryTopicOf	wikipedia-en:Hospital_Universitario_Insular_de_Gran_Canaria ;
+	dbp:otherLinks	dbr:List_of_hospitals_in_Spain .
+@prefix virtrdf:	<http://www.openlinksw.com/schemas/virtrdf#> .
+dbr:Hospital_Universitario_Insular_de_Gran_Canaria	geo:geometry	"POINT(-15.417300224304 28.081100463867)"^^virtrdf:Geometry ;
+	dbp:affiliation	dbr:University_of_Las_Palmas_de_Gran_Canaria ;
+	dbp:imageSize	225 ;
+	dbp:founded	1971 .
+dbr:Isabel_Torres	dbo:wikiPageWikiLink	dbr:Hospital_Universitario_Insular_de_Gran_Canaria .
+
+
+@prefix foaf:	<http://xmlns.com/foaf/0.1/> .
+<http://es.wikipedia.org/wiki/Hospital_Cl\u00EDnico_y_Provincial_de_Barcelona>	foaf:primaryTopic	<http://es.dbpedia.org/resource/Hospital_Cl\u00EDnico_y_Provincial_de_Barcelona> .
+@prefix rdf:	<http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix dbo:	<http://dbpedia.org/ontology/> .
+<http://es.dbpedia.org/resource/Hospital_Cl\u00EDnico_y_Provincial_de_Barcelona>	rdf:type	dbo:ArchitecturalStructure ,
+		dbo:Building .
+@prefix schema:	<http://schema.org/> .
+<http://es.dbpedia.org/resource/Hospital_Cl\u00EDnico_y_Provincial_de_Barcelona>	rdf:type	schema:Place .
+@prefix owl:	<http://www.w3.org/2002/07/owl#> .
+<http://es.dbpedia.org/resource/Hospital_Cl\u00EDnico_y_Provincial_de_Barcelona>	rdf:type	owl:Thing ,
+		dbo:Place .
+@prefix wikidata:	<http://www.wikidata.org/entity/> .
+<http://es.dbpedia.org/resource/Hospital_Cl\u00EDnico_y_Provincial_de_Barcelona>	rdf:type	wikidata:Q16917 ,
+		schema:Hospital ,
+		wikidata:Q41176 ,
+		dbo:Location ,
+		dbo:Hospital .
+@prefix rdfs:	<http://www.w3.org/2000/01/rdf-schema#> .
+<http://es.dbpedia.org/resource/Hospital_Cl\u00EDnico_y_Provincial_de_Barcelona>	rdfs:label	"Hospital Cl\u00EDnico y Provincial de Barcelona"@es ;
+	rdfs:comment	"El Hospital Cl\u00EDnico y Provincial de Barcelona\u200B\u200B (en catal\u00E1n: Hospital Cl\u00EDnic i Provincial de Barcelona) es un hospital docente relacionado con la Universidad de Barcelona y en concreto con la Facultad de Medicina, a la cual rodea f\u00EDsicamente. Est\u00E1 situado en el Ensanche de la Ciudad Condal. Fue fundado en el a\u00F1o 1906 y actualmente forma parte de la Red de Hospitales de Utilizaci\u00F3n P\u00FAblica de Catalu\u00F1a (XHUP).\u200B Ha sido galardonado por IASIST\u200Ben diez a\u00F1os consecutivos como hospital TOP 20 a nivel nacional, se trata de uno de los cuatro grandes hospitales de referencia nacional y regional de Espa\u00F1a."@es ;
+	owl:sameAs	<http://es.dbpedia.org/resource/Hospital_Cl\u00EDnico_y_Provincial_de_Barcelona> ;
+	foaf:name	"Hospital Cl\u00EDnico y Provincial de Barcelona"@es ;
+	foaf:homepage	<http://www.hospitalclinic.org/%3Flanguage=es-ES&tabid=359> .
+@prefix dct:	<http://purl.org/dc/terms/> .
+@prefix category-es:	<http://es.dbpedia.org/resource/Categor\u00EDa:> .
+<http://es.dbpedia.org/resource/Hospital_Cl\u00EDnico_y_Provincial_de_Barcelona>	dct:subject	category-es:Hospitales_de_Barcelona ,
+		<http://es.dbpedia.org/resource/Categor\u00EDa:Arquitectura_de_Espa\u00F1a_de_los_a\u00F1os_1900> ,
+		<http://es.dbpedia.org/resource/Categor\u00EDa:Arquitectura_de_Espa\u00F1a_de_1906> ,
+		<http://es.dbpedia.org/resource/Categor\u00EDa:Arquitectura_en_Catalu\u00F1a_en_el_siglo_XX> ,
+		category-es:Universidad_de_Barcelona ,
+		<http://es.dbpedia.org/resource/Categor\u00EDa:Hospitales_de_Espa\u00F1a_del_siglo_XX> ;
+	foaf:isPrimaryTopicOf	<http://es.wikipedia.org/wiki/Hospital_Cl\u00EDnico_y_Provincial_de_Barcelona> ;
+	dbo:wikiPageID	2391507 ;
+	dbo:wikiPageRevisionID	129558527 ;
+	dbo:wikiPageExternalLink	<http://www.hospitalclinic.org/%3Flanguage=es-ES&tabid=359> .
+@prefix xsd:	<http://www.w3.org/2001/XMLSchema#> .
+<http://es.dbpedia.org/resource/Hospital_Cl\u00EDnico_y_Provincial_de_Barcelona>	dbo:bedCount	"819"^^xsd:nonNegativeInteger ;
+	dbo:wikiPageLength	"6409"^^xsd:nonNegativeInteger .
+@prefix prop-es:	<http://es.dbpedia.org/property/> .
+<http://es.dbpedia.org/resource/Hospital_Cl\u00EDnico_y_Provincial_de_Barcelona>	prop-es:especialidad	"Re\u00FAne pr\u00E1cticamente todas las especialidades m\u00E9dicas y quir\u00FArgicas."@es ;
+	<http://es.dbpedia.org/property/tama\u00F1o>	280 .
+@prefix dbpedia-es:	<http://es.dbpedia.org/resource/> .
+<http://es.dbpedia.org/resource/Hospital_Cl\u00EDnico_y_Provincial_de_Barcelona>	<http://es.dbpedia.org/property/ubicaci\u00F3n>	dbpedia-es:Barcelona ,
+		<http://es.dbpedia.org/resource/Espa\u00F1a> ,
+		<http://es.dbpedia.org/resource/Catalu\u00F1a> ;
+	<http://es.dbpedia.org/property/fechaDeFundaci\u00F3n>	1906 ;
+	dbo:location	<http://es.dbpedia.org/resource/Catalu\u00F1a> ,
+		<http://es.dbpedia.org/resource/Espa\u00F1a> ,
+		dbpedia-es:Barcelona .
+@prefix prov:	<http://www.w3.org/ns/prov#> .
+<http://es.dbpedia.org/resource/Hospital_Cl\u00EDnico_y_Provincial_de_Barcelona>	prov:wasDerivedFrom	<http://es.wikipedia.org/wiki/Hospital_Cl\u00EDnico_y_Provincial_de_Barcelona?oldid=129558527&ns=0> ;
+	dbo:abstract	"El Hospital Cl\u00EDnico y Provincial de Barcelona\u200B\u200B (en catal\u00E1n: Hospital Cl\u00EDnic i Provincial de Barcelona) es un hospital docente relacionado con la Universidad de Barcelona y en concreto con la Facultad de Medicina, a la cual rodea f\u00EDsicamente. Est\u00E1 situado en el Ensanche de la Ciudad Condal. Fue fundado en el a\u00F1o 1906 y actualmente forma parte de la Red de Hospitales de Utilizaci\u00F3n P\u00FAblica de Catalu\u00F1a (XHUP).\u200B Ha sido galardonado por IASIST\u200Ben diez a\u00F1os consecutivos como hospital TOP 20 a nivel nacional, se trata de uno de los cuatro grandes hospitales de referencia nacional y regional de Espa\u00F1a. La poblaci\u00F3n asignada como hospital comunitario, junto con Hospital Plat\u00F3 y Cl\u00EDnica Sagrado Coraz\u00F3n, es de 540.000 habitantes. A la vez es un hospital terciario y de alta complejidad, desarrollando l\u00EDneas de actividad para los pacientes, no s\u00F3lo de Catalu\u00F1a sino tambi\u00E9n de toda Espa\u00F1a e incluso a nivel internacional. La entidad ,\u200B centro sanitario vinculado al Hospital Cl\u00EDnico, desarrolla actividades asistenciales para pacientes privados. Dado el elevado n\u00FAmero de trasplantes que se realizan en el centro, el hospital est\u00E1 vinculado a Transplant Services Foundation (TSF).\u200B Se trata de una entidad dedicada a la extracci\u00F3n y distribuci\u00F3n de \u00F3rganos y tejidos tanto a nivel nacional como internacional. Es pionero de varias intervenciones quir\u00FArgicas practicadas en el estado y el centro hospitalario con mayor producci\u00F3n cient\u00EDfica de Espa\u00F1a.\u200B"@es ;
+	prop-es:nombre	"Hospital Cl\u00EDnico y Provincial de Barcelona"@es ;
+	prop-es:imagen	"Hospital Cl\u00EDnic de Barcelona 02.JPG"@es ;
+	<http://es.dbpedia.org/property/clasificaci\u00F3n>	"Nivel 3"@es ;
+	prop-es:pie	"Hospital Cl\u00EDnico y Provincial de Barcelona"@es ;
+	prop-es:camas	819 .
+<http://es.dbpedia.org/resource/El\u00EDas_Campo>	dbo:employer	<http://es.dbpedia.org/resource/Hospital_Cl\u00EDnico_y_Provincial_de_Barcelona> ;
+	prop-es:empleador	<http://es.dbpedia.org/resource/Hospital_Cl\u00EDnico_y_Provincial_de_Barcelona> .
+dbpedia-es:Hospital_Clinic	dbo:wikiPageRedirects	<http://es.dbpedia.org/resource/Hospital_Cl\u00EDnico_y_Provincial_de_Barcelona> .
+<http://es.dbpedia.org/resource/Hospital_Cl\u00EDnic_de_Barcelona>	dbo:wikiPageRedirects	<http://es.dbpedia.org/resource/Hospital_Cl\u00EDnico_y_Provincial_de_Barcelona> .
+<http://es.dbpedia.org/resource/Hospital_Cl\u00EDnic_i_Provincial_de_Barcelona>	dbo:wikiPageRedirects	<http://es.dbpedia.org/resource/Hospital_Cl\u00EDnico_y_Provincial_de_Barcelona> .
+dbpedia-es:Hospital_Clinic_i_Provincial_de_Barcelona	dbo:wikiPageRedirects	<http://es.dbpedia.org/resource/Hospital_Cl\u00EDnico_y_Provincial_de_Barcelona> .
+dbpedia-es:Hospital_Clinico_de_Barcelona	dbo:wikiPageRedirects	<http://es.dbpedia.org/resource/Hospital_Cl\u00EDnico_y_Provincial_de_Barcelona> .
+<http://es.dbpedia.org/resource/Hospital_Cl\u00EDnico_de_Barcelona>	dbo:wikiPageRedirects	<http://es.dbpedia.org/resource/Hospital_Cl\u00EDnico_y_Provincial_de_Barcelona> .
+<http://es.dbpedia.org/resource/Hospital_Cl\u00EDnic>	dbo:wikiPageRedirects	<http://es.dbpedia.org/resource/Hospital_Cl\u00EDnico_y_Provincial_de_Barcelona> .

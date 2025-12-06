@@ -17,6 +17,7 @@ class Patient(db.Document):
     dni = db.StringField(required=True)
     hospital = db.ReferenceField(Hospital)
     doctors = db.ListField(db.ReferenceField("Doctor")) 
+    premium = db.BooleanField()
 
 class Doctor(db.Document):
     id = db.StringField(primary_key=True, required=True)

@@ -80,6 +80,11 @@
   ],
   "doctors": [
     {
+      "id": "014bd297-0a3d-4a17-b207-cff18769nsu5",
+      "name": "Alvaro",
+      "surname": "Gomez",
+      "speciality": "Traumatologo"
+    }, {
       "id": "014bd297-0a3d-4a17-b207-cff187690045",
       "name": "Dr Pedro",
       "surname": "Garcia",
